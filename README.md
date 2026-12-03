@@ -4,6 +4,8 @@
 
 A macOS utility that brings Windows-style auto-scrolling to macOS. Middle-click over the page or document you want to scroll, then move your pointer to control speed and direction.
 
+[Star Scrollapp on GitHub](https://github.com/fromis-9/scrollapp) if you find it useful.
+
 <img src="img/scrollappicon.png" width="100" alt="Scrollapp Icon">
 
 ## Features
