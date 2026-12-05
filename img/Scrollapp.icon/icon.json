@@ -1,0 +1,26 @@
+{
+  "fill": {
+    "solid": "display-p3:0.985,0.99,1,1"
+  },
+  "groups": [
+    {
+      "layers": [
+        {
+          "image-name": "Original-Tile.png",
+          "name": "Original Scrollapp artwork"
+        }
+      ],
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.08
+      },
+      "translucency": {
+        "enabled": false,
+        "value": 0
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}
